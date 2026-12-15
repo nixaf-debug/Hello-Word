@@ -36,7 +36,6 @@ int main(void) {
     for (number = downStart; number >= downEnd; number--) {
         printf("%d\n", number);
     }
-
+ 
     return 0;
 }
- 
